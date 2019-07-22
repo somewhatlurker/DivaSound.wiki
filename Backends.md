@@ -10,7 +10,7 @@ DirectSound is an older way to output audio on Windows. It should only be used i
 DirectSound has high latency (>40ms), but otherwise should behave similarly to WASAPI mode.
 
 ### WASAPI_Exclusive
-The WASAPI_Exclusive option uses WASAPI in exclusive mode. This is a special low-latency output.  
+The WASAPI_Exclusive option uses WASAPI in exclusive mode. This is a special low-latency output and may not work on all hardware.  
 WASAPI_Exclusive usually provides low latency (<10ms), but it isn't affected by Windows audio processing. Because it uses exclusive mode, audio from other programs cannot be heard and recording may not be possible without a splitter and cable connecting from the output jack to an input.
 
 ### ASIO
