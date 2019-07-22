@@ -1,7 +1,7 @@
 Audio backends are different ways of interfacing with audio hardware that may provide different capabilities. If you want, you can try changing the DivaSound backend by editing `DivaSound.ini`.  
 DivaSound currently supports four backends: WASAPI, DirectSound, WASAPI_Exclusive, and ASIO.
 
-### WASAPI
+### WASAPI (Recommended)
 The WASAPI option uses WASAPI in shared mode. This is the usual way to output audio on Windows.  
 WASAPI usually provides acceptable latency (<30ms) and uses any audio processing Windows usually applies to programs (eg. effects, EQ). Because it uses shared mode, audio from other programs can be heard and recording is possible using this backend.
 
