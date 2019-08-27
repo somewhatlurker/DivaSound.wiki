@@ -1,4 +1,4 @@
-**Note: The ASIO backend does not use these settings. See the ASIO config page (coming soon) for details.**
+**Note: The ASIO backend does not use these settings. See [ASIO Config](https://github.com/somewhatlurker/DivaSound/wiki/ASIO-Config) for details.**
 
 ### Buffer size
 Buffer size is the amount of audio that Windows (or audio hardware) should temporarily store for processing before outputting it. It relates to latency, but isn't exactly the same.
