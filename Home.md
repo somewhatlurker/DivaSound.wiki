@@ -5,7 +5,7 @@ If you haven't at least tried using the defaults, you should do that before touc
 * [Backends](/somewhatlurker/DivaSound/wiki/Backends)
 * [Bit Depth](/somewhatlurker/DivaSound/wiki/Bit-Depth)
 * [Channels](/somewhatlurker/DivaSound/wiki/Channels)
-* [Buffer Settings](somewhatlurker/DivaSound/wiki/Buffer-Size,-Periods)
+* [Buffer Settings](/somewhatlurker/DivaSound/wiki/Buffer-Size,-Periods)
 
 ### Additional options:
 * [Alternate Initialisation Mode](/somewhatlurker/DivaSound/wiki/Alternate-Initialisation-Mode)
