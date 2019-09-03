@@ -17,4 +17,5 @@ WASAPI_Exclusive usually provides low latency (<10ms), but it isn't affected by 
 ASIO is a protocol usually found on professional-level audio interfaces. It requires special driver support that most systems don't provide. If you aren't sure about this, don't use it.  
 ASIO usually provides low latency (<10ms), but like WASAPI_Exclusive mode it isn't affected by Windows audio processing. ASIO can behave like either a shared or exclusive mode depending on your hardware, but even in shared modes recording may not be possible without a splitter and cable.
 
-**Warning: ASIO mode doesn't properly exit. Different drivers may handle this differently. You should close the game from the debug console window for best results.** (Tested using ASIO4ALL)
+**Warning: ASIO mode may not exit properly. Different drivers may handle this differently. If using a recent unstable version of PD Loader, double-tapping escape to quit works best. With older versions of PD Loader, you should close the game from the debug console window for best results.** (Tested using ASIO4ALL)  
+**Task manager should be able to close the game if nothing else is working.**
