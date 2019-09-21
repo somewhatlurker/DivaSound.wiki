@@ -9,4 +9,4 @@ ASIO doesn't have a default device like regular audio, so the device id may have
 
 ### Show Config
 If this is set to 1, the ASIO driver config window will open along with the game. You can use this to set the latency.
-Once configured, you should disable this then restart the game (re-initialisation after launch isn't implemented).
+Your driver may also have a system tray icon that can be used instead.
